@@ -1,0 +1,13 @@
+{
+  "name": "Bench Progress - Diario Panca",
+  "short_name": "Bench Progress",
+  "description": "Diario personale per monitorare panca, peso corporeo e recupero.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
